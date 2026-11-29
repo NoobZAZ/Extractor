@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: 虚空提取 -->
+  <VoidMine.label>извлечение из пустоты</VoidMine.label>
+  <!-- EN: 在虚空提取器中生产资源 -->
+  <VoidMine.description>Производить ресурсы в экстракторе пустоты.</VoidMine.description>
+  <!-- EN: 在虚空提取器中生产资源 -->
+  <VoidMine.reportString>производит ресурсы в экстракторе пустоты</VoidMine.reportString>
+  
+</LanguageData>

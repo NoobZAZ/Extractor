@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: void mine -->
+  <VoidMine.label>извлекать ресурсы из пустоты</VoidMine.label>
+  <!-- EN: void crafting -->
+  <VoidMine.gerund>работать, используя</VoidMine.gerund>
+  <!-- EN: craft -->
+  <VoidMine.verb>работать, используя</VoidMine.verb>
+  
+</LanguageData>

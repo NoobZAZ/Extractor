@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Make_Steel_From_Chunks -->
+  <Make_Steel_From_Chunks.label>выплавить сталь из каменных обломков (25)</Make_Steel_From_Chunks.label>
+  <Make_Steel_From_Chunks.description>Извлечь 25 ед. стали из каменных обломков с помощью передовых методов переработки.</Make_Steel_From_Chunks.description>
+  <Make_Steel_From_Chunks.jobString>Выплавляет сталь из каменных обломков</Make_Steel_From_Chunks.jobString>
+
+  <!-- Make_Component_From_Chunks -->
+  <Make_Component_From_Chunks.label>изготовить компоненты из каменных обломков (5)</Make_Component_From_Chunks.label>
+  <Make_Component_From_Chunks.description>Тщательно переработать каменные обломки для извлечения 5 компонентов.</Make_Component_From_Chunks.description>
+  <Make_Component_From_Chunks.jobString>Изготавливает компоненты из каменных обломков</Make_Component_From_Chunks.jobString>
+
+  <!-- Make_WoodLog_From_Chunks -->
+  <Make_WoodLog_From_Chunks.label>получить древесину из каменных обломков (35)</Make_WoodLog_From_Chunks.label>
+  <Make_WoodLog_From_Chunks.description>Извлечь спрессованную в каменных обломках органику для получения 35 ед. древесины.</Make_WoodLog_From_Chunks.description>
+  <Make_WoodLog_From_Chunks.jobString>Получает древесину из каменных обломков</Make_WoodLog_From_Chunks.jobString>
+
+  <!-- Make_Chemfuel_From_Chunks -->
+  <Make_Chemfuel_From_Chunks.label>получить химтопливо из каменных обломков (25)</Make_Chemfuel_From_Chunks.label>
+  <Make_Chemfuel_From_Chunks.description>Извлечь и переработать химические соединения из каменных обломков для получения 25 ед. химтоплива.</Make_Chemfuel_From_Chunks.description>
+  <Make_Chemfuel_From_Chunks.jobString>Производит химтопливо из каменных обломков</Make_Chemfuel_From_Chunks.jobString>
+
+  <!-- Make_Cloth_From_Chunks -->
+  <Make_Cloth_From_Chunks.label>изготовить ткань из каменных обломков (20)</Make_Cloth_From_Chunks.label>
+  <Make_Cloth_From_Chunks.description>Извлечь волокна из каменных обломков и соткать 20 ед. ткани.</Make_Cloth_From_Chunks.description>
+  <Make_Cloth_From_Chunks.jobString>Изготавливает ткань из каменных обломков</Make_Cloth_From_Chunks.jobString>
+
+</LanguageData>

@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- Mod Settings UI -->
+  <VoidMinerSettingsTitle>Настройки экстрактора пустоты</VoidMinerSettingsTitle>
+  <VoidMinerSettingsCategory>Экстрактор пустоты</VoidMinerSettingsCategory>
+  
+  <!-- Slider Settings -->
+  <GlobalOutputMultiplierLabel>Общий множитель выхода:</GlobalOutputMultiplierLabel>
+  <GlobalTimeMultiplierLabel>Общий множитель времени:</GlobalTimeMultiplierLabel>
+  <OutputMinLabel>Мин. выход:</OutputMinLabel>
+  <OutputMinHint>Минимальное количество получаемых предметов за цикл</OutputMinHint>
+  <ResetToDefaultsButton>По умолчанию</ResetToDefaultsButton>
+  
+  <!-- Item Selection -->
+  <ProducibleItemsTitle>Список доступных для производства предметов (требуется перезапуск игры)</ProducibleItemsTitle>
+  <SearchPlaceholder>Поиск предметов...</SearchPlaceholder>
+  <ValueLabel>Стоимость:</ValueLabel>
+  <OutputLabel>Выход:</OutputLabel>
+  <WorkAmountLabel>Объём работ:</WorkAmountLabel>
+  <FromModLabel>Из мода: {0}</FromModLabel>
+  
+  <!-- Mod Filter -->
+  <ModFilterLabel>Фильтр по модам:</ModFilterLabel>
+  <AllModsLabel>Все моды</AllModsLabel>
+  
+  <!-- Production Window -->
+  <ProductionTargetWindowTitle>Выбор продукции</ProductionTargetWindowTitle>
+  <SelectProductionTarget>Выбор продукции</SelectProductionTarget>
+  <SelectProductionTargetDesc>Выберите предмет для производства</SelectProductionTargetDesc>
+  <StatusProducing>Производство</StatusProducing>
+  <StatusPaused>Пауза</StatusPaused>
+  <ProductionTargetSet>Выбрана продукция: {0}</ProductionTargetSet>
+  <NoPower>Нет питания</NoPower>
+  
+  <!-- Building Names and Descriptions -->
+    <VoidMiner.label>Экстрактор пустоты</VoidMiner.label>
+  <VoidMiner.description>Продвинутое производственное сооружение, которое можно устанавливать на палубе корабля. Производит различные ресурсы за счёт затрат энергии и выполнения работ. Не требует размещения над месторождениями полезных ископаемых и автоматически рассчитывает объём выработки.</VoidMiner.description>
+
+  <AutoVoidMiner.label>Автоэкстрактор пустоты</AutoVoidMiner.label>
+  <AutoVoidMiner.description>Полностью автоматизированное сооружение для добычи ресурсов, не требующее участия поселенцев и производящее продукцию с фиксированным циклом. Объём выработки полностью совпадает с ручной версией.</AutoVoidMiner.description>
+  
+  <!-- Job and Work Related -->
+  <VoidMineJobString>Извлечение из пустоты</VoidMineJobString>
+  <VoidMineJobDescription>Извлечение ресурсов из пустоты</VoidMineJobDescription>
+  
+  <!-- Recipe Related -->
+  <VoidMineRecipeLabel>Извлечение из пустоты — {0}</VoidMineRecipeLabel>
+  <VoidMineRecipeDescription>Произвести в экстракторе пустоты: {0}</VoidMineRecipeDescription>
+  <VoidMineRecipeJobString>Производит в экстракторе пустоты: {0}</VoidMineRecipeJobString>
+  
+  <!-- Unfinished Work -->
+  <UnfinishedVoidWork.label>Незавершённое извлечение из пустоты</UnfinishedVoidWork.label>
+  <UnfinishedVoidWork.description>Незавершённая работа по извлечению из пустоты, которую необходимо доделать.</UnfinishedVoidWork.description>
+  
+  <!-- Messages and Notifications -->
+  <VoidMinerProductionComplete>Производство завершено: {0}</VoidMinerProductionComplete>
+  <VoidMinerProductionStarted>Начато производство: {0}</VoidMinerProductionStarted>
+  <VoidMinerProductionPaused>Производство приостановлено: {0}</VoidMinerProductionPaused>
+  <VoidMinerProductionStopped>Производство остановлено: {0}</VoidMinerProductionStopped>
+  
+  <!-- UI Elements -->
+  <CloseButton>Закрыть</CloseButton>
+  <StartProductionButton>Начать производство</StartProductionButton>
+  <PauseProductionButton>Пауза</PauseProductionButton>
+  <ResumeProductionButton>Продолжить</ResumeProductionButton>
+  <StopProductionButton>Остановить</StopProductionButton>
+  
+  <!-- Status Messages -->
+  <StatusIdle>Ожидание</StatusIdle>
+  <StatusCooldown>Перезарядка</StatusCooldown>
+  <StatusReady>Готово</StatusReady>
+  <StatusWorking>В работе</StatusWorking>
+  
+  <!-- Information Display -->
+  <CurrentProductionTarget>Текущая продукция:</CurrentProductionTarget>
+  <NoProductionTarget>Нет доступных предметов</NoProductionTarget>
+  <ProductionTime>Время производства:</ProductionTime>
+  <RemainingTime>Осталось:</RemainingTime>
+  <Progress>Прогресс:</Progress>
+  
+  <!-- Error Messages -->
+  <ErrorNoPower>Нет электропитания</ErrorNoPower>
+  <ErrorInvalidTarget>Некорректная цель производства</ErrorInvalidTarget>
+  <ErrorBuildingDamaged>Сооружение повреждено</ErrorBuildingDamaged>
+  
+  <!-- Tooltips -->
+  <TooltipVoidMiner>Продвинутое сооружение для производства ресурсов</TooltipVoidMiner>
+  <TooltipAutoVoidMiner>Полностью автоматизированное производство ресурсов</TooltipAutoVoidMiner>
+  <TooltipProductionTarget>Выберите предмет для производства</TooltipProductionTarget>
+  
+  <!-- Auto Void Extractor UI -->
+  <ClickToSelectProductionTarget>Нажмите, чтобы выбрать продукцию для автоэкстрактора пустоты</ClickToSelectProductionTarget>
+  <CurrentStatus>Текущее состояние</CurrentStatus>
+  <StatusStopped>Остановлено</StatusStopped>
+  <CurrentTarget>Продукция: {0}</CurrentTarget>
+  <NeedToSetProductionMaterial>Не выбрана продукция для производства!</NeedToSetProductionMaterial>
+  <ProgressWithRemaining>Прогресс: {0:P1} (осталось: {1})</ProgressWithRemaining>
+  <PausedWithProgress>Пауза: {0:P1}</PausedWithProgress>
+  
+  <!-- Production List UI -->
+  <ProducibleItemsCount>Доступные предметы ({0})</ProducibleItemsCount>
+  <ProductionTimeLabel>Время производства: {0}</ProductionTimeLabel>
+  <ExpectedOutput>Ожидаемый выход: {0}</ExpectedOutput>
+  <StartProduction>Начать производство</StartProduction>
+  <Search>Поиск:</Search>
+  <ProductionControl>Управление производством</ProductionControl>
+  <PauseProduction>Пауза</PauseProduction>
+  <ResumeProduction>Продолжить</ResumeProduction>
+  <StopProduction>Остановить</StopProduction>
+  
+  <!-- Time Formatting -->
+  <TimeFormatDaysHours>{0} дн. {1} ч</TimeFormatDaysHours>
+  <TimeFormatDays>{0} дн.</TimeFormatDays>
+  <TimeFormatHours>{0} ч</TimeFormatHours>
+  
+  <!-- Additional UI Elements -->
+  <SearchLabel>Поиск:</SearchLabel>
+  <ItemCountLabel>Количество предметов:</ItemCountLabel>
+  <OutputAmountLabel>Количество на выходе:</OutputAmountLabel>
+  
+  <!-- Settings Categories -->
+  <SettingsCategoryGeneral>Общие настройки</SettingsCategoryGeneral>
+  <SettingsCategoryProduction>Настройки производства</SettingsCategoryProduction>
+  <SettingsCategoryAdvanced>Дополнительные настройки</SettingsCategoryAdvanced>
+  
+  <!-- Validation Messages -->
+  <ValidationErrorInvalidValue>Недопустимое значение</ValidationErrorInvalidValue>
+  <ValidationErrorOutOfRange>Значение вне допустимого диапазона</ValidationErrorOutOfRange>
+  <ValidationErrorRequired>Обязательное поле</ValidationErrorRequired>
+  
+  <!-- Confirmation Dialogs -->
+  <ConfirmResetSettings>Вы действительно хотите сбросить все настройки к значениям по умолчанию?</ConfirmResetSettings>
+  <ConfirmRemoveItem>Вы действительно хотите удалить предмет «{0}»?</ConfirmRemoveItem>
+  <ConfirmStopProduction>Вы действительно хотите остановить текущее производство?</ConfirmStopProduction>
+  
+  <!-- Unfinished Work -->
+  <TargetProduct>Целевой продукт</TargetProduct>
+  <WorkProgress>Прогресс работы</WorkProgress>
+  <UnfinishedVoidWork>Незавершённое извлечение из пустоты</UnfinishedVoidWork>
+  <UnfinishedVoidWorkWithProduct>Незавершённое извлечение из пустоты — {0}</UnfinishedVoidWorkWithProduct>
+  
+  <!-- Mod Selection Window -->
+  <ModSelectionTitle>Выбор мода</ModSelectionTitle>
+  <AvailableModsLabel>Доступные моды ({0}/{1})</AvailableModsLabel>
+  
+  <!-- Production Modes -->
+  <SingleProduction>Разовое производство</SingleProduction>
+  <MaintainQuantity>Поддержание запаса</MaintainQuantity>
+  <ContinuousProduction>Непрерывное производство</ContinuousProduction>
+  
+  <!-- Production Status Information -->
+  <SingleProductionStatus>Разовое производство</SingleProductionStatus>
+  <MaintainQuantityStatus>Поддержание запаса</MaintainQuantityStatus>
+  <ContinuousProductionStatus>Непрерывное производство</ContinuousProductionStatus>
+  
+  <!-- Quantity Control -->
+  <Count>Количество</Count>
+  
+  <!-- Unknown Status -->
+  <Unknown>Неизвестно</Unknown>
+
+  <!-- Search Feature Extension -->
+  <AddAndStartProduction>Добавить и начать</AddAndStartProduction>
+  <ProductAddedToAllowed>Предмет «{0}» добавлен в список разрешённых для производства</ProductAddedToAllowed>
+  <ProducibleItemsCount>Всего доступных предметов: {0}</ProducibleItemsCount>
+
+  <!-- Search Tooltip -->
+  <SearchAndAddItems>Поиск и добавление новых предметов (отображается до 50 результатов, поддерживается поиск по всем предметам)</SearchAndAddItems>
+
+  <!-- Update Notes -->
+  <UpdateNotes>Обновления:
+1. Добавлена возможность поворота построек
+2. Автоэкстрактор пустоты теперь поддерживает поиск и добавление предметов в производство в один клик без захода в настройки
+3. Добавлена поддержка производства отдельных генов</UpdateNotes>
+
+  <!-- Single Gene Genepack Related -->
+  <SingleGeneGenepackLabel>Генный пакет ({0})</SingleGeneGenepackLabel>
+  <SingleGeneGenepackDescription>Генный пакет, содержащий один ген «{0}». {1}</SingleGeneGenepackDescription>
+
+  <!-- Search Statistics -->
+  <AllProducibleItemsCount>Всего доступных предметов: {0} (разрешено: {1})</AllProducibleItemsCount>
+  <SearchResultsCount>Результатов поиска: {0} (точных совпадений: {1}, по началу слова: {2}, разрешено: {3})</SearchResultsCount>
+
+  <!-- Item Status -->
+  <ItemAllowed>✓ Разрешено</ItemAllowed>
+  <ItemCanAdd>+ Добавить</ItemCanAdd>
+</LanguageData>
