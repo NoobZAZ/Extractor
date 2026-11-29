@@ -162,7 +162,6 @@
   <!-- Search Feature Extension -->
   <AddAndStartProduction>Добавить и начать</AddAndStartProduction>
   <ProductAddedToAllowed>Предмет «{0}» добавлен в список разрешённых для производства</ProductAddedToAllowed>
-  <ProducibleItemsCount>Всего доступных предметов: {0}</ProducibleItemsCount>
 
   <!-- Search Tooltip -->
   <SearchAndAddItems>Поиск и добавление новых предметов (отображается до 50 результатов, поддерживается поиск по всем предметам)</SearchAndAddItems>
