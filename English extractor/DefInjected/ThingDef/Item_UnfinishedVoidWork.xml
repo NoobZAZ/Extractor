@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: 未完成的虚空提取工作 -->
+  <UnfinishedVoidWork.label>Unfinished Void Extraction Work</UnfinishedVoidWork.label>
+  <!-- EN: 虚空提取器的未完成工作，包含当前生产进度 -->
+  <UnfinishedVoidWork.description>Unfinished void extraction work containing current production progress</UnfinishedVoidWork.description>
+  
+</LanguageData>

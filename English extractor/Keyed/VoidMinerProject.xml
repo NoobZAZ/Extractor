@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- Mod Settings UI -->
+  <VoidMinerSettingsTitle>Void Extractor Settings</VoidMinerSettingsTitle>
+  <VoidMinerSettingsCategory>Void Extractor</VoidMinerSettingsCategory>
+  
+  <!-- Slider Settings -->
+  <GlobalOutputMultiplierLabel>Global Output Multiplier:</GlobalOutputMultiplierLabel>
+  <GlobalTimeMultiplierLabel>Global Time Multiplier:</GlobalTimeMultiplierLabel>
+  <OutputMinLabel>Output Min:</OutputMinLabel>
+  <OutputMinHint>Minimum output amount for all items</OutputMinHint>
+  <ResetToDefaultsButton>Reset to Defaults</ResetToDefaultsButton>
+  
+  <!-- Item Selection -->
+  <ProducibleItemsTitle>Producible Items List (Requires Game Restart)</ProducibleItemsTitle>
+  <SearchPlaceholder>Search items...</SearchPlaceholder>
+  <ValueLabel>Value:</ValueLabel>
+  <OutputLabel>Output:</OutputLabel>
+  <WorkAmountLabel>Work Amount:</WorkAmountLabel>
+  <FromModLabel>From Mod: {0}</FromModLabel>
+  
+  <!-- Mod Filter -->
+  <ModFilterLabel>Mod Filter:</ModFilterLabel>
+  <AllModsLabel>All Mods</AllModsLabel>
+  
+  <!-- Production Window -->
+  <ProductionTargetWindowTitle>Select Production Target</ProductionTargetWindowTitle>
+  <SelectProductionTarget>Select Production Target</SelectProductionTarget>
+  <SelectProductionTargetDesc>Choose what to produce</SelectProductionTargetDesc>
+  <StatusProducing>Producing</StatusProducing>
+  <StatusPaused>Paused</StatusPaused>
+  <ProductionTargetSet>Production target set to: {0}</ProductionTargetSet>
+  <NoPower>No Power</NoPower>
+  
+  <!-- Building Names and Descriptions -->
+    <VoidMiner.label>Void Extractor</VoidMiner.label>
+  <VoidMiner.description>Advanced resource production building that can be installed on ship floors, consuming power and work to manufacture various resources. This building does not need to be placed on specific minerals and can intelligently calculate output quantities.</VoidMiner.description>
+
+  <AutoVoidMiner.label>Auto Void Extractor</AutoVoidMiner.label>
+  <AutoVoidMiner.description>Fully automated resource production building that requires no manual operation and automatically produces resources on a fixed cycle. Output quantity is exactly the same as the manual version.</AutoVoidMiner.description>
+  
+  <!-- Job and Work Related -->
+  <VoidMineJobString>Void Mining</VoidMineJobString>
+  <VoidMineJobDescription>Mining resources from the void</VoidMineJobDescription>
+  
+  <!-- Recipe Related -->
+  <VoidMineRecipeLabel>Void Extraction - {0}</VoidMineRecipeLabel>
+  <VoidMineRecipeDescription>Produce {0} in the Void Extractor</VoidMineRecipeDescription>
+  <VoidMineRecipeJobString>Producing {0} in the Void Extractor</VoidMineRecipeJobString>
+  
+  <!-- Unfinished Work -->
+  <UnfinishedVoidWork.label>Unfinished Void Work</UnfinishedVoidWork.label>
+  <UnfinishedVoidWork.description>Incomplete void mining work that needs to be finished</UnfinishedVoidWork.description>
+  
+  <!-- Messages and Notifications -->
+  <VoidMinerProductionComplete>{0} Production Complete</VoidMinerProductionComplete>
+  <VoidMinerProductionStarted>Production started for {0}</VoidMinerProductionStarted>
+  <VoidMinerProductionPaused>Production paused for {0}</VoidMinerProductionPaused>
+  <VoidMinerProductionStopped>Production stopped for {0}</VoidMinerProductionStopped>
+  
+  <!-- UI Elements -->
+  <CloseButton>Close</CloseButton>
+  <StartProductionButton>Start Production</StartProductionButton>
+  <PauseProductionButton>Pause</PauseProductionButton>
+  <ResumeProductionButton>Resume</ResumeProductionButton>
+  <StopProductionButton>Stop</StopProductionButton>
+  
+  <!-- Status Messages -->
+  <StatusIdle>Idle</StatusIdle>
+  <StatusCooldown>Cooldown</StatusCooldown>
+  <StatusReady>Ready</StatusReady>
+  <StatusWorking>Working</StatusWorking>
+  
+  <!-- Information Display -->
+  <CurrentProductionTarget>Current Production Target:</CurrentProductionTarget>
+  <NoProductionTarget>No items available</NoProductionTarget>
+  <ProductionTime>Production Time:</ProductionTime>
+  <RemainingTime>Remaining:</RemainingTime>
+  <Progress>Progress:</Progress>
+  
+  <!-- Error Messages -->
+  <ErrorNoPower>No power available</ErrorNoPower>
+  <ErrorInvalidTarget>Invalid production target</ErrorInvalidTarget>
+  <ErrorBuildingDamaged>Building is damaged</ErrorBuildingDamaged>
+  
+  <!-- Tooltips -->
+  <TooltipVoidMiner>Advanced resource production building</TooltipVoidMiner>
+  <TooltipAutoVoidMiner>Fully automated resource production</TooltipAutoVoidMiner>
+  <TooltipProductionTarget>Select what to produce</TooltipProductionTarget>
+  
+  <!-- Auto Void Extractor UI -->
+  <ClickToSelectProductionTarget>Click to select production target for Auto Void Extractor</ClickToSelectProductionTarget>
+  <CurrentStatus>Current Status</CurrentStatus>
+  <StatusStopped>Stopped</StatusStopped>
+  <CurrentTarget>Target: {0}</CurrentTarget>
+  <NeedToSetProductionMaterial>Need to set production material!</NeedToSetProductionMaterial>
+  <ProgressWithRemaining>Progress: {0:P1} (Remaining: {1})</ProgressWithRemaining>
+  <PausedWithProgress>Paused: {0:P1}</PausedWithProgress>
+  
+  <!-- Production List UI -->
+  <ProducibleItemsCount>Producible Items ({0})</ProducibleItemsCount>
+  <ProductionTimeLabel>Production Time: {0}</ProductionTimeLabel>
+  <ExpectedOutput>Expected Output: {0}</ExpectedOutput>
+  <StartProduction>Start Production</StartProduction>
+  <Search>Search:</Search>
+  <ProductionControl>Production Control</ProductionControl>
+  <PauseProduction>Pause</PauseProduction>
+  <ResumeProduction>Resume</ResumeProduction>
+  <StopProduction>Stop</StopProduction>
+  
+  <!-- Time Formatting -->
+  <TimeFormatDaysHours>{0} days {1} hours</TimeFormatDaysHours>
+  <TimeFormatDays>{0} days</TimeFormatDays>
+  <TimeFormatHours>{0} hours</TimeFormatHours>
+  
+  <!-- Additional UI Elements -->
+  <SearchLabel>Search:</SearchLabel>
+  <ItemCountLabel>Item Count:</ItemCountLabel>
+  <OutputAmountLabel>Output Amount:</OutputAmountLabel>
+  
+  <!-- Settings Categories -->
+  <SettingsCategoryGeneral>General Settings</SettingsCategoryGeneral>
+  <SettingsCategoryProduction>Production Settings</SettingsCategoryProduction>
+  <SettingsCategoryAdvanced>Advanced Settings</SettingsCategoryAdvanced>
+  
+  <!-- Validation Messages -->
+  <ValidationErrorInvalidValue>Invalid value</ValidationErrorInvalidValue>
+  <ValidationErrorOutOfRange>Out of range</ValidationErrorOutOfRange>
+  <ValidationErrorRequired>Required</ValidationErrorRequired>
+  
+  <!-- Confirmation Dialogs -->
+  <ConfirmResetSettings>Are you sure you want to reset all settings to default values?</ConfirmResetSettings>
+  <ConfirmRemoveItem>Are you sure you want to remove item {0}?</ConfirmRemoveItem>
+  <ConfirmStopProduction>Are you sure you want to stop current production?</ConfirmStopProduction>
+  
+  <!-- Unfinished Work -->
+  <TargetProduct>Target Product</TargetProduct>
+  <WorkProgress>Work Progress</WorkProgress>
+  <UnfinishedVoidWork>Unfinished Void Extraction Work</UnfinishedVoidWork>
+  <UnfinishedVoidWorkWithProduct>Unfinished Void Extraction Work - {0}</UnfinishedVoidWorkWithProduct>
+  
+  <!-- Mod Selection Window -->
+  <ModSelectionTitle>Select Mod</ModSelectionTitle>
+  <AvailableModsLabel>Available Mods ({0}/{1})</AvailableModsLabel>
+  
+  <!-- Production Modes -->
+  <SingleProduction>Single Production</SingleProduction>
+  <MaintainQuantity>Maintain Quantity</MaintainQuantity>
+  <ContinuousProduction>Continuous Production</ContinuousProduction>
+  
+  <!-- Production Status Information -->
+  <SingleProductionStatus>Single Production</SingleProductionStatus>
+  <MaintainQuantityStatus>Maintain Quantity</MaintainQuantityStatus>
+  <ContinuousProductionStatus>Continuous Production</ContinuousProductionStatus>
+  
+  <!-- Quantity Control -->
+  <Count>Count</Count>
+  
+  <!-- Unknown Status -->
+  <Unknown>Unknown</Unknown>
+
+  <!-- Search Feature Extension -->
+  <AddAndStartProduction>Add and Production</AddAndStartProduction>
+  <ProductAddedToAllowed>{0} has been added to allowed production list</ProductAddedToAllowed>
+  <ProducibleItemsCount>All producible items: {0}</ProducibleItemsCount>
+
+  <!-- Search Tooltip -->
+  <SearchAndAddItems>Search and add new items, max 50 results displayed, supports searching all items</SearchAndAddItems>
+
+  <!-- Update Notes -->
+  <UpdateNotes>Updates:
+1. Rotation support added
+2. Auto Void Miner now supports one-click search and add items to production, no need to open settings
+3. Support for producing specific single genes</UpdateNotes>
+
+  <!-- Single Gene Genepack Related -->
+  <SingleGeneGenepackLabel>Genepack({0})</SingleGeneGenepackLabel>
+  <SingleGeneGenepackDescription>A genepack containing a single gene '{0}'. {1}</SingleGeneGenepackDescription>
+
+  <!-- Search Statistics -->
+  <AllProducibleItemsCount>All producible items: {0} (allowed: {1})</AllProducibleItemsCount>
+  <SearchResultsCount>Search results: {0} (exact matches: {1}, prefix matches: {2}, allowed: {3})</SearchResultsCount>
+
+  <!-- Item Status -->
+  <ItemAllowed>✓ Allowed</ItemAllowed>
+  <ItemCanAdd>+ Can add</ItemCanAdd>
+</LanguageData>

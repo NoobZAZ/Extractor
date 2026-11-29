@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: AutoVoidMiner.label -->
+  <AutoVoidMiner.label>Auto Void Extractor</AutoVoidMiner.label>
+  <!-- EN: AutoVoidMiner.description -->
+  <AutoVoidMiner.description>Advanced resource production building that can be installed on ship floors. Produces various resources by consuming power and work. This building does not need to be placed on specific minerals and can intelligently calculate output quantities. The automatic version has only 70% work efficiency.</AutoVoidMiner.description>
+  
+  <!-- EN: 虚空钻井 -->
+  <VoidMiner.label>Void Extractor</VoidMiner.label>
+  <!-- EN: 高级资源生产建筑，可以安装到飞船地板上，通过消耗电力和工作量来制造各种资源。该建筑无需放置在具体矿物上，能够智能计算产出数量。 -->
+  <VoidMiner.description>Advanced resource production building that can be installed on ship floors. Produces various resources by consuming power and work. This building does not need to be placed on specific minerals and can intelligently calculate output quantities.</VoidMiner.description>
+  
+</LanguageData>
